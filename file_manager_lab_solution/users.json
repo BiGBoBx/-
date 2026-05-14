@@ -1,0 +1,10 @@
+{
+    "BOB": {
+        "password_hash": "52579f5dd420f7ab7590d737a27881b48f7853f8444dd3f5a5af9825b0ce7fc3",
+        "quota_bytes": 10485760
+    },
+    "Ali": {
+        "password_hash": "862ef3927a7c8acfd3e79aa547800ef285cd9b13a39f5ec2d47554981cb313c8",
+        "quota_bytes": 10485760
+    }
+}

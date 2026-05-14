@@ -1,0 +1,5 @@
+{
+    "workspace_root": "workspace",
+    "users_db": "users.json",
+    "default_quota_bytes": 10485760
+}
